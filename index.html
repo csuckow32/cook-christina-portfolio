@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Christina Cook's web and software development portfolio, featuring a capstone and academic projects.">
+  <title>Christina Cook | Web &amp; Software Development Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Christina Cook portfolio home">CC<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#outcomes">Skills &amp; outcomes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> WEB &amp; SOFTWARE DEVELOPMENT</p>
+        <h1 id="hero-title">Hi, I’m Christina.<br><span>I build useful things.</span></h1>
+        <p class="hero-copy">A collection of projects exploring practical problems, thoughtful design, and the skills behind working applications.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Portfolio overview">
+        <p class="panel-label">A LITTLE ABOUT THE WORK</p>
+        <div class="panel-number">03<span> / projects</span></div>
+        <p>From a documentation review tool to an online store and a notes app.</p>
+        <div class="panel-tags"><span>Web apps</span><span>Databases</span><span>Mobile UI</span></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="shell about-grid">
+        <div>
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>Making ideas<br>work in practice.</h2>
+        </div>
+        <div class="about-copy">
+          <p>This portfolio brings together my capstone and academic projects in web and software development.</p>
+          <p>Each project gave me an opportunity to turn an idea into an application, work through challenges, and explore tools for building clear, useful experiences.</p>
+          <div class="skill-list" aria-label="Technologies used">
+            <span>Python</span><span>FastAPI</span><span>JavaScript</span><span>C#</span><span>SQL Server</span><span>React</span><span>TypeScript</span><span>Ionic</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / SELECTED WORK</p>
+          <h2>Projects with purpose.</h2>
+        </div>
+        <p>Three projects, each with a different problem to solve and a different set of tools.</p>
+      </div>
+
+      <article class="project project-featured">
+        <div class="project-intro">
+          <div class="project-topline"><span class="project-type">CAPSTONE PROJECT</span><span class="project-number">01</span></div>
+          <h3>ComplyLoop Audit Tool</h3>
+          <p class="project-summary">A practice environment for reviewing sample documentation, creating audit summaries, and planning follow-up actions.</p>
+          <div class="project-tags"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>HTML &amp; CSS</span></div>
+          <div class="project-links">
+            <a href="https://medical-necessity-checker.onrender.com/">Visit the app <span aria-hidden="true">&rarr;</span></a>
+            <a href="https://github.com/csuckow32/medical-necessity-checker">View repository <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+        <div class="project-details">
+          <dl>
+            <div><dt>Problem</dt><dd>Documentation review can be time-consuming and difficult to practice without a clear process.</dd></div>
+            <div><dt>My role</dt><dd>Individual developer: planning, design, development, testing, and documentation.</dd></div>
+            <div><dt>Challenge</dt><dd>Keeping the project focused while making its limits and sample checklist results clear.</dd></div>
+            <div><dt>What I learned</dt><dd>How a FastAPI application connects a browser interface with data validation and review logic.</dd></div>
+          </dl>
+          <p class="project-note">For practice only. Use made-up information; results do not determine actual coverage or medical necessity.</p>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project project-card">
+          <div class="project-topline"><span class="project-type">WEB APPLICATION</span><span class="project-number">02</span></div>
+          <h3>Cook Ecommerce</h3>
+          <p class="project-summary">An online store for kitchen products, with product browsing, accounts, a cart, checkout, and management features.</p>
+          <div class="project-tags"><span>C#</span><span>ASP.NET Core MVC</span><span>Entity Framework</span><span>SQL Server</span></div>
+          <dl>
+            <div><dt>Problem</dt><dd>Bring product browsing and common shopping tasks together in one website.</dd></div>
+            <div><dt>My role</dt><dd>Individual developer.</dd></div>
+            <div><dt>Challenge</dt><dd>Connecting products, customer information, and orders while keeping the shopping flow clear.</dd></div>
+            <div><dt>What I learned</dt><dd>How a database and an MVC application can work together to manage store data.</dd></div>
+          </dl>
+          <p class="project-note">An academic project using sample store information.</p>
+        </article>
+
+        <article class="project project-card">
+          <div class="project-topline"><span class="project-type">MOBILE-STYLE APPLICATION</span><span class="project-number">03</span></div>
+          <h3>Duly Noted</h3>
+          <p class="project-summary">A notes app with screens for creating, editing, and organizing notes, including an archive.</p>
+          <div class="project-tags"><span>React</span><span>TypeScript</span><span>Ionic</span><span>Capacitor</span></div>
+          <dl>
+            <div><dt>Problem</dt><dd>Provide a simple place to write and organize notes.</dd></div>
+            <div><dt>My role</dt><dd>Individual developer.</dd></div>
+            <div><dt>Challenge</dt><dd>Keeping note information and selected items in sync across different screens.</dd></div>
+            <div><dt>What I learned</dt><dd>How React components, shared state, and navigation work together in a mobile-style interface.</dd></div>
+          </dl>
+          <p class="project-note">The reviewed version keeps notes in app memory; it is not presented here as permanent storage.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="outcomes-section" id="outcomes">
+      <div class="shell section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / SKILLS IN ACTION</p>
+            <h2>Connecting work<br>to outcomes.</h2>
+          </div>
+          <p>Examples of how these projects demonstrate skills from the web and software development program.</p>
+        </div>
+        <div class="outcomes-grid">
+          <article><span>01</span><h3>Design applications</h3><p>ComplyLoop turns a documentation review workflow into screens for checking notes, reviewing findings, and planning follow-up actions.</p></article>
+          <article><span>02</span><h3>Work with data</h3><p>Cook Ecommerce uses SQL Server and Entity Framework to work with products, customers, and orders. ComplyLoop also supports files for saving and restoring practice work.</p></article>
+          <article><span>03</span><h3>Develop software</h3><p>All three projects use application code to handle user actions and organize information. ComplyLoop includes automated tests for its supported workflows.</p></article>
+          <article><span>04</span><h3>Build web experiences</h3><p>ComplyLoop and Cook Ecommerce use browser interfaces; Duly Noted explores a mobile-style interface with Ionic and React.</p></article>
+          <article><span>05</span><h3>Document work</h3><p>ComplyLoop includes setup instructions, a user guide, API information, and a description of its limits.</p></article>
+          <article><span>06</span><h3>Use infrastructure</h3><p>ComplyLoop is available through Render, with its source code maintained in GitHub.</p></article>
+          <article><span>07</span><h3>Explore new technology</h3><p>ComplyLoop applies FastAPI to a practical review workflow and demonstrates its use for validation and API routes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell contact-section" id="contact">
+      <div>
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2>Let’s connect.</h2>
+        <p>Interested in learning more about my projects? I’d be happy to hear from you.</p>
+      </div>
+      <a class="button button-primary" href="mailto:cookhouse32@gmail.com">Email Christina <span aria-hidden="true">&rarr;</span></a>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner"><span>Christina Cook</span><span>Web &amp; Software Development Portfolio</span></div>
+  </footer>
+</body>
+</html>
