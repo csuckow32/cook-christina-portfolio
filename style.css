@@ -72,6 +72,7 @@ h3 { line-height: 1.25; letter-spacing: -.02em; }
 .project-intro .project-tags span { background: white; }
 .project-links { display: flex; flex-wrap: wrap; gap: 20px; }
 .project-links a { font-size: .9rem; font-weight: 700; text-decoration: none; }
+.project-card .project-links { margin: -4px 0 25px; }
 dl { margin: 0; }
 dl > div { margin-bottom: 16px; }
 dt { margin-bottom: 2px; color: var(--ink); font-size: .8rem; font-weight: 800; }
