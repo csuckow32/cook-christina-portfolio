@@ -88,6 +88,7 @@ dd { margin: 0; color: #4a6061; font-size: .92rem; }
 .outcomes-grid span { color: var(--teal); font-size: .73rem; font-weight: 800; }
 .outcomes-grid h3 { margin-block: 15px 9px; font-size: 1.07rem; }
 .outcomes-grid p { margin: 0; color: #4a6061; font-size: .9rem; }
+.outcomes-grid p + p { margin-top: 10px; }
 .contact-section { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding-block: 90px; }
 .contact-section h2 { margin-bottom: 12px; }
 .contact-section p:last-child { color: var(--muted); margin-bottom: 0; }
